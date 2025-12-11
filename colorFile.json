@@ -1,4 +1,4 @@
- primaryColor: '#39814c',
+{ primaryColor: '#39814c',
   secondaryColor: '#def0e4',
   primaryDisable: '#C6E4D0',
   primaryLogo: '#132b1fff',
@@ -17,3 +17,4 @@
   primaryHover: '#5AB279',
   secondaryHover: '#DEF0E4',
   primaryLogoSize: 'x6l',
+}
